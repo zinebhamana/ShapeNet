@@ -5,8 +5,6 @@ import matplotlib.pyplot as plt
 
 from dataset import ShapeNetPartDataset
 from pointnet_seg import PointNetPartSegmentation
-
-
 # ---------------------------------
 # Configuration
 # ---------------------------------
